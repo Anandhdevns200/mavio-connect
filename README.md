@@ -16,3 +16,7 @@ See the SQL schema in Database and the OpenAPI description at /openapi/v1.json. 
 
 Records and actions are capped to keep disposable workspaces small. This product demonstrates workflows over fictional records. It is designed for the public demo, with no external data integration or durable business records.
 Forecasts multiply open opportunity value by stage probability. CSV imports accept the two-column customer format Name,Segment. Follow-ups are scheduled records without email or calendar delivery.
+
+## Continuous deployment
+
+Render tracks the main branch and deploys after GitHub Actions checks pass.
